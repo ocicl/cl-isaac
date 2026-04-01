@@ -7,3 +7,4 @@ Optimized Common Lisp version of Bob Jenkins' ISAAC-32 and ISAAC-64 algorithms, 
 | commit  | 51ee060                                        |
 | systems | cl-isaac                                       |
 |---------+------------------------------------------------|
+ 

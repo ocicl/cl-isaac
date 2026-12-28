@@ -4,7 +4,7 @@ Optimized Common Lisp version of Bob Jenkins' ISAAC-32 and ISAAC-64 algorithms, 
 
 |---------+------------------------------------------------|
 | source  | git:https://github.com/thephoeron/cl-isaac.git |
-| commit  | 1c70c38                                        |
+| commit  | d7d4c33                                        |
 | systems | cl-isaac                                       |
 |---------+------------------------------------------------|
   
